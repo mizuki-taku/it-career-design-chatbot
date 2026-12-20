@@ -67,7 +67,7 @@ pydantic-settings==2.6.1
 pydantic_core==2.23.4
 pydeck==0.9.1
 Pygments==2.18.0
-PyMuPDF==1.19.6
+PyMuPDF==1.24.1
 PyMuPDFb==1.24.1
 pyparsing==3.2.3
 python-dateutil==2.9.0.post0
